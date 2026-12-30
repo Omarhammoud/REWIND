@@ -24,6 +24,10 @@
 <canvas id="game" tabindex="-1"></canvas>
 <div id="load"><div id="bar"></div></div>
 <div id="note"></div>
+<script>
+  // Unity 6000.7.1 crashes on the first touch in browsers with JSPI, such as Chrome. Without it Unity uses its own fallback.
+  delete WebAssembly.promising; delete WebAssembly.Suspending;
+</script>
 <script src="Build/{{{ LOADER_FILENAME }}}"></script>
 <script>
   const canvas = document.getElementById("game"), note = document.getElementById("note");
