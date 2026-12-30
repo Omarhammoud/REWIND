@@ -2,7 +2,9 @@
 
 One control: hold anywhere to rewind time, release to let it run.
 
-**Play:** run `Builds/Windows/REWIND.exe` (mouse or space bar), or open the folder in Unity 6000.7.1f1,
+**Play in the browser:** https://omarhammoud.github.io/REWIND/
+
+**Play on a PC:** run `Builds/Windows/REWIND.exe` (mouse or space bar), or open the folder in Unity 6000.7.1f1,
 load `Assets/Rewind/Game.unity`, set the Game view to a portrait size and press Play.
 
 **The rule that makes it a game:** the orb, its trail, particles, progress and backdrop all run
