@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaa7a53e9d9349f4cbbd92a1c0acc271, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Rewind.Game::Rewind.Game.GameConfig
+  Simulation:
+    CruiseSpeed: 5
+    LaunchSpeed: 1.5
+    Acceleration: 5
+    OrbRadius: 0.26
+    WeaveAmplitude: 0.9
+    WeaveLength: 19
+    WeaveStart: 45
+    WeaveFadeIn: 40
+    RewindSpeed: 1.7
+    RewindRamp: 0.1
+    ResumeRamp: 0.16
+    MaxHistory: 4
+    MinHistoryToStart: 0.1
+    HazardRateWhileRewinding: 1
+    FirstGateY: 12
+    GateSpacingEasy: 9.5
+    GateSpacingHard: 7
+    GapWidthEasy: 3.7
+    GapWidthHard: 2.9
+    GapTravelEasy: 2.2
+    GapTravelHard: 2.6
+    GatePeriodEasy: 3.4
+    GatePeriodHard: 2.5
+    GateHalfThickness: 0.2
+    DifficultyDistance: 350
+  DeathLockout: 0.35
+  RestartDuration: 0.45
+  ShaftHalfWidth: 4.6
+  MinViewHalfHeight: 8
+  OrbScreenHeight: 0.28
+  TiltDegrees: 7
+  FollowSharpness: 16
+  CrashShake: 0.35
+  ForwardBottom: {r: 0.012, g: 0.03, b: 0.06, a: 1}
+  ForwardTop: {r: 0.02, g: 0.1, b: 0.15, a: 1}
+  ForwardOrb: {r: 0.55, g: 1, b: 0.92, a: 1}
+  RewindBottom: {r: 0.07, g: 0.02, b: 0.08, a: 1}
+  RewindTop: {r: 0.17, g: 0.05, b: 0.15, a: 1}
+  RewindOrb: {r: 1, g: 0.78, b: 0.35, a: 1}
+  Hazard: {r: 1, g: 0.27, b: 0.34, a: 1}

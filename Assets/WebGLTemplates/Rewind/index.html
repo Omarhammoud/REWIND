@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{{ PRODUCT_NAME }}}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<!-- Lets "Add to Home Screen" open the game full screen. -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#03080f">
+<link rel="icon" href="data:,">
+<style>
+  /* Holding is the whole game, so nothing may select, zoom, scroll or open a menu. */
+  * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #03080f; overscroll-behavior: none; touch-action: none; position: fixed; inset: 0; }
+  #game { position: absolute; top: 0; height: 100%; left: 50%; transform: translateX(-50%); width: min(100vw, 75dvh); outline: none; touch-action: none; }
+  #load { position: absolute; left: 20%; right: 20%; top: 50%; height: 2px; background: #ffffff22; }
+  #bar { height: 100%; width: 0; background: #8cffeb; box-shadow: 0 0 12px #8cffeb; }
+  #note { position: absolute; left: 8%; right: 8%; top: 54%; text-align: center; color: #cfeee9; font: 15px system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="-1"></canvas>
+<div id="load"><div id="bar"></div></div>
+<div id="note"></div>
+<script src="Build/{{{ LOADER_FILENAME }}}"></script>
+<script>
+  const canvas = document.getElementById("game"), note = document.getElementById("note");
+  for (const type of ["contextmenu", "selectstart", "gesturestart", "dblclick"]) document.addEventListener(type, e => e.preventDefault());
+  document.addEventListener("touchmove", e => e.preventDefault(), { passive: false });
+  createUnityInstance(canvas, {
+    dataUrl: "Build/{{{ DATA_FILENAME }}}",
+    frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+    codeUrl: "Build/{{{ CODE_FILENAME }}}",
+    streamingAssetsUrl: "StreamingAssets",
+    companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+    productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+    productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+    autoSyncPersistentDataPath: true, // keeps progress between visits
+    devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2), // full 3x costs speed and is not visible here
+    showBanner: (message, type) => { if (type === "error") note.textContent = message; }
+  }, progress => { document.getElementById("bar").style.width = 100 * progress + "%"; })
+  .then(game => {
+    document.getElementById("load").remove();
+    document.addEventListener("visibilitychange", () => { if (document.hidden) game.SendMessage("Game Manager", "Pause"); });
+  })
+  .catch(error => { note.textContent = "The game could not start: " + error; });
+</script>
+</body>
+</html>

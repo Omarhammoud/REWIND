@@ -1,0 +1,1 @@
+{ "name": "Rewind.Game", "rootNamespace": "Rewind.Game", "references": ["Rewind.Core","Unity.InputSystem","UnityEngine.UI"], "autoReferenced": true }

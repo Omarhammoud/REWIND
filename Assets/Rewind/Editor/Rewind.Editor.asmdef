@@ -1,0 +1,1 @@
+{ "name": "Rewind.Editor", "rootNamespace": "Rewind.EditorTools", "references": ["Rewind.Core","Rewind.Game","UnityEngine.UI","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime"], "includePlatforms": ["Editor"] }

@@ -1,0 +1,52 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild*/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Captures/
+/Data/
+*.csproj
+*.sln
+*.slnx
+*.user
+.vs/
+.vscode/
+.idea/
+.utmp/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+*.apk
+*.aab
+
+# Test copies and backups
+/mirror*/
+*.bak
+*.orig
+*.zip
+*~
+
+# Keys and signing files
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+.env*
+
+# Tools
+!/Tools/**/*.csproj
+/Tools/**/bin/
+/Tools/**/obj/
+/Tools/**/out/
+__pycache__/
+
+# Windows and macOS
+Thumbs.db
+desktop.ini
+.DS_Store

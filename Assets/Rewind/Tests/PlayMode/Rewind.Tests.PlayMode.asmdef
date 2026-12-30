@@ -1,0 +1,1 @@
+{ "name": "Rewind.Tests.PlayMode", "references": ["Rewind.Core","Rewind.Game","Unity.InputSystem","UnityEngine.TestRunner","UnityEditor.TestRunner"], "includePlatforms": [], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }

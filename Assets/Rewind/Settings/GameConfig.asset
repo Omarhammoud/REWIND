@@ -1,0 +1,231 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aaa7a53e9d9349f4cbbd92a1c0acc271, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Rewind.Game::Rewind.Game.GameConfig
+  Simulation:
+    CruiseSpeed: 5
+    LaunchSpeed: 1.5
+    Acceleration: 5
+    OrbRadius: 0.26
+    WeaveAmplitude: 0.9
+    WeaveLength: 19
+    WeaveStart: 45
+    WeaveFadeIn: 40
+    RewindSpeed: 1.7
+    RewindRamp: 0.1
+    ResumeRamp: 0.16
+    MaxHistory: 4
+    MinHistoryToStart: 0.1
+    HazardRateWhileRewinding: 1
+    EnergySeconds: 2.3
+    EnergyRefill: 5.5
+    MinEnergyToStart: 0.06
+    FirstObstacleY: 12
+    ClearSpaceEasy: 9
+    ClearSpaceHard: 7.6
+    DifficultyDistance: 350
+    FullIntensityDistance: 900
+    PatternSpace: 1.15
+    SliderGapEasy: 3.7
+    SliderGapHard: 3.1
+    UnlockAt:
+    - 0
+    - 18
+    - 42
+    - 70
+    - 100
+    - 135
+    - 170
+    ShardRadius: 0.45
+    PassPoints: 5
+    PerfectPoints: 10
+    ClutchPoints: 15
+    ShardPoints: 5
+    PerfectWindow: 0.06
+    ReleaseGrace: 0.1
+    ClutchWindow: 0.3
+    MaxMultiplier: 10
+  Patterns:
+  - {fileID: 11400000, guid: 32974937337f4814caf106e29f39a623, type: 2}
+  - {fileID: 11400000, guid: bcde39bb3a76db44e9934bcf526dd79a, type: 2}
+  - {fileID: 11400000, guid: 88464ad30d67b564099cfe074e1a075a, type: 2}
+  - {fileID: 11400000, guid: 94ffbd204cf1744439bb80e50b4ebef0, type: 2}
+  - {fileID: 11400000, guid: 3a8b1549b6160c846b8319bb695833f4, type: 2}
+  - {fileID: 11400000, guid: b90241a07473baa4983fb2995ebefcdf, type: 2}
+  - {fileID: 11400000, guid: 2d4c3f281b7cae44d92e78ff6108a03c, type: 2}
+  - {fileID: 11400000, guid: 42a0415959443bd448dc68b583ec786d, type: 2}
+  - {fileID: 11400000, guid: aa2d2faa17db5ff4482ced43efe8359c, type: 2}
+  - {fileID: 11400000, guid: 7dd3fe3c1e0077d43b2d38908f26eb1a, type: 2}
+  - {fileID: 11400000, guid: 55fe7a379b3de9b468786e8fc7f0c7d6, type: 2}
+  - {fileID: 11400000, guid: 796162f74594739408315332be5d6c29, type: 2}
+  - {fileID: 11400000, guid: 29377cd2f99014f4d8f08d8e61c12735, type: 2}
+  - {fileID: 11400000, guid: 97cea3b3091bfdc47861938dc04d5279, type: 2}
+  - {fileID: 11400000, guid: 274ae29da4c53e34b9680ea7c7f8d640, type: 2}
+  - {fileID: 11400000, guid: 2e35f9e13a9d47d4aad4f2fb155ca339, type: 2}
+  - {fileID: 11400000, guid: 573acb50b2aa2dd4b96c07000a24b2e7, type: 2}
+  - {fileID: 11400000, guid: 972d53694147b7e48ad84ec56597b331, type: 2}
+  - {fileID: 11400000, guid: f7e6b2eaabeb1ae4fa2ab2395c75e582, type: 2}
+  - {fileID: 11400000, guid: f8b7f565ffc90a1458b68085fa75a445, type: 2}
+  - {fileID: 11400000, guid: 2ff26d8f68aa4354f9712f8802f98cf3, type: 2}
+  - {fileID: 11400000, guid: 47a6d1a7a4685514a80dafd2c8d1a197, type: 2}
+  DeathLockout: 0.35
+  RestartDuration: 0.45
+  ShaftHalfWidth: 4.6
+  MinViewHalfHeight: 8
+  OrbScreenHeight: 0.28
+  TiltDegrees: 7
+  FollowSharpness: 16
+  CrashShake: 0.35
+  RollDegrees: 0.9
+  ZoneLength: 200
+  Themes:
+  - Name: Abyss
+    ForwardOrb: {r: 0.55, g: 1, b: 0.92, a: 1}
+    RewindOrb: {r: 1, g: 0.78, b: 0.35, a: 1}
+    Rewind:
+      Bottom: {r: 0.07, g: 0.02, b: 0.08, a: 1}
+      Top: {r: 0.17, g: 0.05, b: 0.15, a: 1}
+    Zones:
+    - Bottom: {r: 0.012, g: 0.035, b: 0.065, a: 1}
+      Top: {r: 0.02, g: 0.13, b: 0.18, a: 1}
+    - Bottom: {r: 0.02, g: 0.03, b: 0.09, a: 1}
+      Top: {r: 0.05, g: 0.1, b: 0.27, a: 1}
+    - Bottom: {r: 0.01, g: 0.045, b: 0.045, a: 1}
+      Top: {r: 0.03, g: 0.17, b: 0.12, a: 1}
+    - Bottom: {r: 0.035, g: 0.04, b: 0.055, a: 1}
+      Top: {r: 0.12, g: 0.15, b: 0.2, a: 1}
+  - Name: Aurora
+    ForwardOrb: {r: 0.68, g: 1, b: 0.55, a: 1}
+    RewindOrb: {r: 1, g: 0.88, b: 0.4, a: 1}
+    Rewind:
+      Bottom: {r: 0.06, g: 0.045, b: 0.015, a: 1}
+      Top: {r: 0.16, g: 0.11, b: 0.03, a: 1}
+    Zones:
+    - Bottom: {r: 0.01, g: 0.04, b: 0.03, a: 1}
+      Top: {r: 0.03, g: 0.2, b: 0.13, a: 1}
+    - Bottom: {r: 0.01, g: 0.03, b: 0.06, a: 1}
+      Top: {r: 0.03, g: 0.14, b: 0.22, a: 1}
+    - Bottom: {r: 0.02, g: 0.045, b: 0.015, a: 1}
+      Top: {r: 0.1, g: 0.19, b: 0.05, a: 1}
+  - Name: Mono
+    ForwardOrb: {r: 0.92, g: 0.95, b: 1, a: 1}
+    RewindOrb: {r: 1, g: 0.82, b: 0.55, a: 1}
+    Rewind:
+      Bottom: {r: 0.05, g: 0.04, b: 0.03, a: 1}
+      Top: {r: 0.14, g: 0.11, b: 0.08, a: 1}
+    Zones:
+    - Bottom: {r: 0.02, g: 0.02, b: 0.025, a: 1}
+      Top: {r: 0.09, g: 0.095, b: 0.11, a: 1}
+    - Bottom: {r: 0.03, g: 0.03, b: 0.035, a: 1}
+      Top: {r: 0.14, g: 0.145, b: 0.16, a: 1}
+  - Name: Sundown
+    ForwardOrb: {r: 1, g: 0.87, b: 0.62, a: 1}
+    RewindOrb: {r: 0.5, g: 0.86, b: 1, a: 1}
+    Rewind:
+      Bottom: {r: 0.01, g: 0.03, b: 0.08, a: 1}
+      Top: {r: 0.03, g: 0.12, b: 0.24, a: 1}
+    Zones:
+    - Bottom: {r: 0.03, g: 0.025, b: 0.07, a: 1}
+      Top: {r: 0.2, g: 0.11, b: 0.08, a: 1}
+    - Bottom: {r: 0.02, g: 0.03, b: 0.08, a: 1}
+      Top: {r: 0.1, g: 0.12, b: 0.22, a: 1}
+    - Bottom: {r: 0.05, g: 0.03, b: 0.03, a: 1}
+      Top: {r: 0.24, g: 0.16, b: 0.07, a: 1}
+  Cosmetics:
+  - Id: orb.diamond
+    Name: DIAMOND
+    Slot: 0
+    Price: 0
+    Style: 0
+  - Id: orb.pearl
+    Name: PEARL
+    Slot: 0
+    Price: 60
+    Style: 1
+  - Id: orb.halo
+    Name: HALO
+    Slot: 0
+    Price: 120
+    Style: 2
+  - Id: orb.star
+    Name: STAR
+    Slot: 0
+    Price: 180
+    Style: 3
+  - Id: orb.chrono
+    Name: CHRONO
+    Slot: 0
+    Price: 300
+    Style: 4
+  - Id: trail.ribbon
+    Name: RIBBON
+    Slot: 1
+    Price: 0
+    Style: 0
+  - Id: trail.dashes
+    Name: DASHES
+    Slot: 1
+    Price: 60
+    Style: 1
+  - Id: trail.dots
+    Name: DOTS
+    Slot: 1
+    Price: 120
+    Style: 2
+  - Id: trail.helix
+    Name: HELIX
+    Slot: 1
+    Price: 240
+    Style: 3
+  - Id: sparks.embers
+    Name: EMBERS
+    Slot: 2
+    Price: 0
+    Style: 0
+  - Id: sparks.none
+    Name: NONE
+    Slot: 2
+    Price: 0
+    Style: 3
+  - Id: sparks.bubbles
+    Name: BUBBLES
+    Slot: 2
+    Price: 100
+    Style: 1
+  - Id: sparks.rays
+    Name: RAYS
+    Slot: 2
+    Price: 160
+    Style: 2
+  - Id: world.abyss
+    Name: ABYSS
+    Slot: 3
+    Price: 0
+    Style: 0
+  - Id: world.aurora
+    Name: AURORA
+    Slot: 3
+    Price: 150
+    Style: 1
+  - Id: world.mono
+    Name: MONO
+    Slot: 3
+    Price: 200
+    Style: 2
+  - Id: world.sundown
+    Name: SUNDOWN
+    Slot: 3
+    Price: 300
+    Style: 3
+  Hazard: {r: 1, g: 0.27, b: 0.34, a: 1}
+  Shard: {r: 0.72, g: 0.6, b: 1, a: 1}
